@@ -1,0 +1,42 @@
+{% extends "layout.html" %}
+{% block content %}
+<div class="card">
+  <div class="row">
+    <div>
+      <h2 style="margin:0">Invoices</h2>
+      <p class="muted">Latest 300 invoices.</p>
+    </div>
+    {% if current_user.role == "owner" %}
+      <a class="btn primary" href="{{ url_for('invoice_new') }}">New Invoice</a>
+    {% endif %}
+  </div>
+
+  <table class="tbl" style="margin-top:14px">
+    <thead>
+      <tr>
+        <th style="width:120px">Bill No</th>
+        <th style="width:120px">Date</th>
+        <th>Customer</th>
+        <th style="width:140px">Qty (QTL)</th>
+        <th style="width:160px">Total</th>
+        <th style="width:120px"></th>
+      </tr>
+    </thead>
+    <tbody>
+      {% for inv in invoices %}
+      <tr>
+        <td><a href="{{ url_for('invoice_view', invoice_id=inv.id) }}">{{ inv.bill_no }}</a></td>
+        <td>{{ inv.invoice_date }}</td>
+        <td>{{ inv.customer_name }}</td>
+        <td>{{ "%.3f"|format((qty_totals.get(inv.id) or 0)) }}</td>
+        <td>{{ "%.2f"|format(inv.total_amount or 0) }}</td>
+        <td><a class="btn ghost" href="{{ url_for('invoice_pdf', invoice_id=inv.id) }}">PDF</a></td>
+      </tr>
+      {% endfor %}
+      {% if invoices|length == 0 %}
+      <tr><td colspan="6" class="muted">No invoices yet.</td></tr>
+      {% endif %}
+    </tbody>
+  </table>
+</div>
+{% endblock %}

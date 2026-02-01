@@ -1,0 +1,54 @@
+{% extends "layout.html" %}
+{% block content %}
+<div class="card">
+  <div class="row">
+    <div>
+      <h2 style="margin:0">New Invoice</h2>
+      <p class="muted">Bill No is auto-generated. Fixed values are controlled from Settings (⚙️).</p>
+    </div>
+  </div>
+
+  <input type="hidden" id="csrfToken" value="{{ csrf_token() }}">
+
+  <div class="grid">
+    <div>
+      <label>Bill No</label><input class="in" value="Auto-generated" disabled>
+      <label>Account No</label><input class="in" id="account_no" placeholder="Account number">
+      <label>Date</label><input class="in" id="invoice_date" type="date">
+    </div>
+    <div>
+      <label>Customer Name (Title)</label><input class="in" id="customer_name" placeholder="Customer / Party name">
+      <label>Email (optional)</label><input class="in" id="customer_email" placeholder="customer@example.com">
+      <label>PAN No (optional)</label><input class="in" id="pan_no" placeholder="PAN (optional)">
+      <div style="height:10px"></div>
+      <p class="muted" style="margin-top:12px">
+        Fixed on invoice: <b>Address</b>, <b>GSTIN</b>, <b>TO name</b>, <b>HSN</b> — change in Settings.
+      </p>
+    </div>
+  </div>
+
+  <div class="row" style="margin-top:14px">
+    <h3>Items</h3>
+    <button class="btn ghost" type="button" id="addRowBtn">Add row</button>
+  </div>
+
+  <table class="tbl" id="itemsTbl">
+    <thead>
+      <tr>
+        <th style="width:70px">S</th>
+        <th>Particulars</th>
+        <th style="width:140px">Qty (QTL)</th>
+        <th style="width:120px">Rate</th>
+        <th style="width:140px">Amount</th>
+        <th style="width:70px"></th>
+      </tr>
+    </thead>
+    <tbody id="itemsBody"></tbody>
+  </table>
+
+  <div class="row" style="margin-top:14px">
+    <div class="pillbox">Total: <span id="totalVal">0.00</span></div>
+    <button class="btn primary" id="saveBtn" type="button">Generate</button>
+  </div>
+</div>
+{% endblock %}

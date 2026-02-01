@@ -1,0 +1,96 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sidhu Brothers</title>
+  <link rel="stylesheet" href="/static/app.css">
+  <script defer src="/static/invoice.js"></script>
+  <script defer src="/static/settings.js"></script>
+</head>
+<body>
+  <div class="wrap">
+    {% if current_user.is_authenticated %}
+      <input type="hidden" id="csrfToken" value="{{ csrf_token() }}">
+    {% endif %}
+    <header class="top">
+      <div class="brand">
+        <div class="logo"></div>
+        <div>
+          <div class="b1">Sidhu Brothers</div>
+          <div class="b2">Invoice Generator</div>
+        </div>
+      </div>
+
+      <div class="top-right">
+        {% if current_user.is_authenticated %}
+          <div class="nav">
+            <a href="/invoices">Invoices</a>
+            {% if current_user.role == "owner" %}
+              <a href="/invoices/new">New Invoice</a>
+              <button class="btn ghost" type="button" id="openSettingsBtn" title="Settings">⚙️</button>
+            {% endif %}
+            
+
+            <form method="post" action="/logout" style="display:inline">
+              <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+              <button class="btn" type="submit">Logout</button>
+            </form>
+          </div>
+        {% endif %}
+      </div>
+    </header>
+
+    {% with messages = get_flashed_messages(with_categories=true) %}
+      {% if messages %}
+        <div class="msgs">
+          {% for cat, msg in messages %}
+            <div class="msg {{cat}}">{{ msg }}</div>
+          {% endfor %}
+        </div>
+      {% endif %}
+    {% endwith %}
+
+    {% block content %}{% endblock %}
+  </div>
+
+  {% if current_user.is_authenticated and current_user.role == "owner" %}
+  <div class="modal" id="settingsModal" aria-hidden="true">
+    <div class="modal-card">
+      <div class="modal-head">
+        <div>
+          <div class="mh">Invoice Settings</div>
+          <div class="muted">These values apply to all future invoices.</div>
+        </div>
+      </div>
+
+      <div class="grid" style="margin-top:12px">
+        <div>
+          <label>TO Name</label>
+          <input class="in" id="set_fixed_to_name" placeholder="Sidhu Brothers">
+
+          <label>GSTIN</label>
+          <input class="in" id="set_fixed_gstin" placeholder="UDYAM-PB-13-0028088">
+
+          <label>HSN Code (optional)</label>
+          <input class="in" id="set_fixed_hsn" placeholder="">
+        </div>
+
+        <div>
+          <label>Address</label>
+          <textarea class="in" id="set_fixed_address" rows="6" placeholder="RAMANDI ROAD, BHAMMA KALAN (MANSA)"></textarea>
+          </div>
+          <div>
+          <button class="btn primary" type="button" id="closeSettingsBtn">Close</button>
+          <button class="btn primary" type="button" id="saveSettingsBtn">Save</button>
+        </div>
+        <span class="topic">------MORE SETTINGS-----</span>
+          <a class="navlink" href="/users">ManageUsers</a>
+          <a class="navlink" href="/account/password">Change Password</a>
+        
+      </div>
+    </div>
+  </div>
+  {% endif %}
+</body>
+</html>

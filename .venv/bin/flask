@@ -1,0 +1,7 @@
+#!/Users/brar_harry/Downloads/sidhu_invoice_v1_0_final_full/.venv/bin/python3.12
+import sys
+from flask.cli import main
+if __name__ == '__main__':
+    if sys.argv[0].endswith('.exe'):
+        sys.argv[0] = sys.argv[0][:-4]
+    sys.exit(main())

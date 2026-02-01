@@ -1,0 +1,4193 @@
+{
+  "sheet_name": "Sheet1 (2)",
+  "range": "A1:G24",
+  "min_row": 1,
+  "max_row": 24,
+  "min_col": 1,
+  "max_col": 7,
+  "col_widths": {
+    "A": 9.83203125,
+    "B": 10.83203125,
+    "C": 20.5,
+    "D": 14.0,
+    "E": 10.6640625,
+    "F": 12.5,
+    "G": 7.1640625
+  },
+  "row_heights": {
+    "1": 21.75,
+    "2": 21.75,
+    "3": 15.0,
+    "4": 15.0,
+    "5": 15.0,
+    "6": 15.0,
+    "7": 15.0,
+    "8": 15.0,
+    "9": 15.0,
+    "10": 15.0,
+    "11": 15.0,
+    "12": 19.25,
+    "13": 15.0,
+    "14": 15.0,
+    "15": 15.0,
+    "16": 15.0,
+    "17": 15.0,
+    "18": 15.0,
+    "19": 15.0,
+    "20": 15.0,
+    "21": 15.75,
+    "22": 15.75,
+    "23": 15.75,
+    "24": 15.75
+  },
+  "merges": [
+    "C1:E1",
+    "F10:G10",
+    "F6:G6",
+    "A1:B1",
+    "D21:E21",
+    "B12:C12",
+    "F21:G21",
+    "B21:C21",
+    "F12:G12",
+    "A2:G3",
+    "B13:C20",
+    "F13:G20",
+    "A11:G11",
+    "C9:G9",
+    "E13:E20",
+    "D13:D20",
+    "A4:G5",
+    "A7:G7",
+    "C8:G8",
+    "A8:B8",
+    "C6:E6",
+    "E24:G24",
+    "A10:B10",
+    "A9:B9",
+    "F1:G1",
+    "A13:A20",
+    "C10:E10"
+  ],
+  "cells": {
+    "A1": {
+      "value": null,
+      "number_format": "General",
+      "font": {
+        "name": "Calibri",
+        "size": 10.0,
+        "bold": false,
+        "italic": false
+      },
+      "alignment": {
+        "horizontal": "left",
+        "vertical": "center",
+        "wrap_text": false
+      },
+      "border": {
+        "left": {
+          "style": "thin"
+        },
+        "right": null,
+        "top": {
+          "style": "thin"
+        },
+        "bottom": {
+          "style": "thin"
+        }
+      }
+    },
+    "B1": {
+      "value": null,
+      "number_format": "General",
+      "font": {
+        "name": "Calibri",
+        "size": 10.0,
+        "bold": false,
+        "italic": false
+      },
+      "alignment": {
+        "horizontal": null,
+        "vertical": null,
+        "wrap_text": false
+      },
+      "border": {
+        "left": null,
+        "right": null,
+        "top": {
+          "style": "thin"
+        },
+        "bottom": {
+          "style": "thin"
+        }
+      }
+    },
+    "C1": {
+      "value": "BILL OF SUPPLY",
+      "number_format": "General",
+      "font": {
+        "name": "Calibri",
+        "size": 12.0,
+        "bold": true,
+        "italic": false
+      },
+      "alignment": {
+        "horizontal": "center",
+        "vertical": "center",
+        "wrap_text": false
+      },
+      "border": {
+        "left": null,
+        "right": null,
+        "top": {
+          "style": "thin"
+        },
+        "bottom": {
+          "style": "thin"
+        }
+      }
+    },
+    "D1": {
+      "value": null,
+      "number_format": "General",
+      "font": {
+        "name": "Calibri",
+        "size": 10.0,
+        "bold": false,
+        "italic": false
+      },
+      "alignment": {
+        "horizontal": null,
+        "vertical": null,
+        "wrap_text": false
+      },
+      "border": {
+        "left": null,
+        "right": null,
+        "top": {
+          "style": "thin"
+        },
+        "bottom": {
+          "style": "thin"
+        }
+      }
+    },
+    "E1": {
+      "value": null,
+      "number_format": "General",
+      "font": {
+        "name": "Calibri",
+        "size": 10.0,
+        "bold": false,
+        "italic": false
+      },
+      "alignment": {
+        "horizontal": null,
+        "vertical": null,
+        "wrap_text": false
+      },
+      "border": {
+        "left": null,
+        "right": null,
+        "top": {
+          "style": "thin"
+        },
+        "bottom": {
+          "style": "thin"
+        }
+      }
+    },
+    "F1": {
+      "value": null,
+      "number_format": "General",
+      "font": {
+        "name": "Calibri",
+        "size": 10.0,
+        "bold": true,
+        "italic": false
+      },
+      "alignment": {
+        "horizontal": "center",
+        "vertical": "center",
+        "wrap_text": false
+      },
+      "border": {
+        "left": null,
+        "right": null,
+        "top": {
+          "style": "thin"
+        },
+        "bottom": {
+          "style": "thin"
+        }
+      }
+    },
+    "G1": {
+      "value": null,
+      "number_format": "General",
+      "font": {
+        "name": "Calibri",
+        "size": 10.0,
+        "bold": false,
+        "italic": false
+      },
+      "alignment": {
+        "horizontal": null,
+        "vertical": null,
+        "wrap_text": false
+      },
+      "border": {
+        "left": null,
+        "right": {
+          "style": "thin"
+        },
+        "top": {
+          "style": "thin"
+        },
+        "bottom": {
+          "style": "thin"
+        }
+      }
+    },
+    "A2": {
+      "value": "",
+      "number_format": "General",
+      "font": {
+        "name": "Calibri",
+        "size": 28.0,
+        "bold": true,
+        "italic": false
+      },
+      "alignment": {
+        "horizontal": "center",
+        "vertical": "center",
+        "wrap_text": false
+      },
+      "border": {
+        "left": {
+          "style": "thin"
+        },
+        "right": null,
+        "top": {
+          "style": "thin"
+        },
+        "bottom": null
+      }
+    },
+    "B2": {
+      "value": null,
+      "number_format": "General",
+      "font": {
+        "name": "Calibri",
+        "size": 10.0,
+        "bold": false,
+        "italic": false
+      },
+      "alignment": {
+        "horizontal": null,
+        "vertical": null,
+        "wrap_text": false
+      },
+      "border": {
+        "left": null,
+        "right": null,
+        "top": {
+          "style": "thin"
+        },
+        "bottom": null
+      }
+    },
+    "C2": {
+      "value": null,
+      "number_format": "General",
+      "font": {
+        "name": "Calibri",
+        "size": 10.0,
+        "bold": false,
+        "italic": false
+      },
+      "alignment": {
+        "horizontal": null,
+        "vertical": null,
+        "wrap_text": false
+      },
+      "border": {
+        "left": null,
+        "right": null,
+        "top": {
+          "style": "thin"
+        },
+        "bottom": null
+      }
+    },
+    "D2": {
+      "value": null,
+      "number_format": "General",
+      "font": {
+        "name": "Calibri",
+        "size": 10.0,
+        "bold": false,
+        "italic": false
+      },
+      "alignment": {
+        "horizontal": null,
+        "vertical": null,
+        "wrap_text": false
+      },
+      "border": {
+        "left": null,
+        "right": null,
+        "top": {
+          "style": "thin"
+        },
+        "bottom": null
+      }
+    },
+    "E2": {
+      "value": null,
+      "number_format": "General",
+      "font": {
+        "name": "Calibri",
+        "size": 10.0,
+        "bold": false,
+        "italic": false
+      },
+      "alignment": {
+        "horizontal": null,
+        "vertical": null,
+        "wrap_text": false
+      },
+      "border": {
+        "left": null,
+        "right": null,
+        "top": {
+          "style": "thin"
+        },
+        "bottom": null
+      }
+    },
+    "F2": {
+      "value": null,
+      "number_format": "General",
+      "font": {
+        "name": "Calibri",
+        "size": 10.0,
+        "bold": false,
+        "italic": false
+      },
+      "alignment": {
+        "horizontal": null,
+        "vertical": null,
+        "wrap_text": false
+      },
+      "border": {
+        "left": null,
+        "right": null,
+        "top": {
+          "style": "thin"
+        },
+        "bottom": null
+      }
+    },
+    "G2": {
+      "value": null,
+      "number_format": "General",
+      "font": {
+        "name": "Calibri",
+        "size": 10.0,
+        "bold": false,
+        "italic": false
+      },
+      "alignment": {
+        "horizontal": null,
+        "vertical": null,
+        "wrap_text": false
+      },
+      "border": {
+        "left": null,
+        "right": {
+          "style": "thin"
+        },
+        "top": {
+          "style": "thin"
+        },
+        "bottom": null
+      }
+    },
+    "A3": {
+      "value": null,
+      "number_format": "General",
+      "font": {
+        "name": "Calibri",
+        "size": 10.0,
+        "bold": false,
+        "italic": false
+      },
+      "alignment": {
+        "horizontal": null,
+        "vertical": null,
+        "wrap_text": false
+      },
+      "border": {
+        "left": {
+          "style": "thin"
+        },
+        "right": null,
+        "top": null,
+        "bottom": null
+      }
+    },
+    "B3": {
+      "value": null,
+      "number_format": "General",
+      "font": {
+        "name": "Calibri",
+        "size": 10.0,
+        "bold": false,
+        "italic": false
+      },
+      "alignment": {
+        "horizontal": null,
+        "vertical": null,
+        "wrap_text": false
+      },
+      "border": {
+        "left": null,
+        "right": null,
+        "top": null,
+        "bottom": {
+          "style": "thin"
+        }
+      }
+    },
+    "C3": {
+      "value": null,
+      "number_format": "General",
+      "font": {
+        "name": "Calibri",
+        "size": 10.0,
+        "bold": false,
+        "italic": false
+      },
+      "alignment": {
+        "horizontal": null,
+        "vertical": null,
+        "wrap_text": false
+      },
+      "border": {
+        "left": null,
+        "right": null,
+        "top": null,
+        "bottom": {
+          "style": "thin"
+        }
+      }
+    },
+    "D3": {
+      "value": null,
+      "number_format": "General",
+      "font": {
+        "name": "Calibri",
+        "size": 10.0,
+        "bold": false,
+        "italic": false
+      },
+      "alignment": {
+        "horizontal": null,
+        "vertical": null,
+        "wrap_text": false
+      },
+      "border": {
+        "left": null,
+        "right": null,
+        "top": null,
+        "bottom": {
+          "style": "thin"
+        }
+      }
+    },
+    "E3": {
+      "value": null,
+      "number_format": "General",
+      "font": {
+        "name": "Calibri",
+        "size": 10.0,
+        "bold": false,
+        "italic": false
+      },
+      "alignment": {
+        "horizontal": null,
+        "vertical": null,
+        "wrap_text": false
+      },
+      "border": {
+        "left": null,
+        "right": null,
+        "top": null,
+        "bottom": {
+          "style": "thin"
+        }
+      }
+    },
+    "F3": {
+      "value": null,
+      "number_format": "General",
+      "font": {
+        "name": "Calibri",
+        "size": 10.0,
+        "bold": false,
+        "italic": false
+      },
+      "alignment": {
+        "horizontal": null,
+        "vertical": null,
+        "wrap_text": false
+      },
+      "border": {
+        "left": null,
+        "right": null,
+        "top": null,
+        "bottom": {
+          "style": "thin"
+        }
+      }
+    },
+    "G3": {
+      "value": null,
+      "number_format": "General",
+      "font": {
+        "name": "Calibri",
+        "size": 10.0,
+        "bold": false,
+        "italic": false
+      },
+      "alignment": {
+        "horizontal": null,
+        "vertical": null,
+        "wrap_text": false
+      },
+      "border": {
+        "left": null,
+        "right": {
+          "style": "thin"
+        },
+        "top": null,
+        "bottom": {
+          "style": "thin"
+        }
+      }
+    },
+    "A4": {
+      "value": "SUPPLIERS OF PADDY STRAW",
+      "number_format": "General",
+      "font": {
+        "name": "Calibri",
+        "size": 10.0,
+        "bold": true,
+        "italic": false
+      },
+      "alignment": {
+        "horizontal": "center",
+        "vertical": "center",
+        "wrap_text": false
+      },
+      "border": {
+        "left": {
+          "style": "thin"
+        },
+        "right": null,
+        "top": {
+          "style": "thin"
+        },
+        "bottom": null
+      }
+    },
+    "B4": {
+      "value": null,
+      "number_format": "General",
+      "font": {
+        "name": "Calibri",
+        "size": 10.0,
+        "bold": false,
+        "italic": false
+      },
+      "alignment": {
+        "horizontal": null,
+        "vertical": null,
+        "wrap_text": false
+      },
+      "border": {
+        "left": null,
+        "right": null,
+        "top": {
+          "style": "thin"
+        },
+        "bottom": null
+      }
+    },
+    "C4": {
+      "value": null,
+      "number_format": "General",
+      "font": {
+        "name": "Calibri",
+        "size": 10.0,
+        "bold": false,
+        "italic": false
+      },
+      "alignment": {
+        "horizontal": null,
+        "vertical": null,
+        "wrap_text": false
+      },
+      "border": {
+        "left": null,
+        "right": null,
+        "top": {
+          "style": "thin"
+        },
+        "bottom": null
+      }
+    },
+    "D4": {
+      "value": null,
+      "number_format": "General",
+      "font": {
+        "name": "Calibri",
+        "size": 10.0,
+        "bold": false,
+        "italic": false
+      },
+      "alignment": {
+        "horizontal": null,
+        "vertical": null,
+        "wrap_text": false
+      },
+      "border": {
+        "left": null,
+        "right": null,
+        "top": {
+          "style": "thin"
+        },
+        "bottom": null
+      }
+    },
+    "E4": {
+      "value": null,
+      "number_format": "General",
+      "font": {
+        "name": "Calibri",
+        "size": 10.0,
+        "bold": false,
+        "italic": false
+      },
+      "alignment": {
+        "horizontal": null,
+        "vertical": null,
+        "wrap_text": false
+      },
+      "border": {
+        "left": null,
+        "right": null,
+        "top": {
+          "style": "thin"
+        },
+        "bottom": null
+      }
+    },
+    "F4": {
+      "value": null,
+      "number_format": "General",
+      "font": {
+        "name": "Calibri",
+        "size": 10.0,
+        "bold": false,
+        "italic": false
+      },
+      "alignment": {
+        "horizontal": null,
+        "vertical": null,
+        "wrap_text": false
+      },
+      "border": {
+        "left": null,
+        "right": null,
+        "top": {
+          "style": "thin"
+        },
+        "bottom": null
+      }
+    },
+    "G4": {
+      "value": null,
+      "number_format": "General",
+      "font": {
+        "name": "Calibri",
+        "size": 10.0,
+        "bold": false,
+        "italic": false
+      },
+      "alignment": {
+        "horizontal": null,
+        "vertical": null,
+        "wrap_text": false
+      },
+      "border": {
+        "left": null,
+        "right": {
+          "style": "thin"
+        },
+        "top": {
+          "style": "thin"
+        },
+        "bottom": null
+      }
+    },
+    "A5": {
+      "value": null,
+      "number_format": "General",
+      "font": {
+        "name": "Calibri",
+        "size": 10.0,
+        "bold": false,
+        "italic": false
+      },
+      "alignment": {
+        "horizontal": null,
+        "vertical": null,
+        "wrap_text": false
+      },
+      "border": {
+        "left": {
+          "style": "thin"
+        },
+        "right": null,
+        "top": null,
+        "bottom": {
+          "style": "thin"
+        }
+      }
+    },
+    "B5": {
+      "value": null,
+      "number_format": "General",
+      "font": {
+        "name": "Calibri",
+        "size": 10.0,
+        "bold": false,
+        "italic": false
+      },
+      "alignment": {
+        "horizontal": null,
+        "vertical": null,
+        "wrap_text": false
+      },
+      "border": {
+        "left": null,
+        "right": null,
+        "top": null,
+        "bottom": {
+          "style": "thin"
+        }
+      }
+    },
+    "C5": {
+      "value": null,
+      "number_format": "General",
+      "font": {
+        "name": "Calibri",
+        "size": 10.0,
+        "bold": false,
+        "italic": false
+      },
+      "alignment": {
+        "horizontal": null,
+        "vertical": null,
+        "wrap_text": false
+      },
+      "border": {
+        "left": null,
+        "right": null,
+        "top": null,
+        "bottom": {
+          "style": "thin"
+        }
+      }
+    },
+    "D5": {
+      "value": null,
+      "number_format": "General",
+      "font": {
+        "name": "Calibri",
+        "size": 10.0,
+        "bold": false,
+        "italic": false
+      },
+      "alignment": {
+        "horizontal": null,
+        "vertical": null,
+        "wrap_text": false
+      },
+      "border": {
+        "left": null,
+        "right": null,
+        "top": null,
+        "bottom": {
+          "style": "thin"
+        }
+      }
+    },
+    "E5": {
+      "value": null,
+      "number_format": "General",
+      "font": {
+        "name": "Calibri",
+        "size": 10.0,
+        "bold": false,
+        "italic": false
+      },
+      "alignment": {
+        "horizontal": null,
+        "vertical": null,
+        "wrap_text": false
+      },
+      "border": {
+        "left": null,
+        "right": null,
+        "top": null,
+        "bottom": {
+          "style": "thin"
+        }
+      }
+    },
+    "F5": {
+      "value": null,
+      "number_format": "General",
+      "font": {
+        "name": "Calibri",
+        "size": 10.0,
+        "bold": false,
+        "italic": false
+      },
+      "alignment": {
+        "horizontal": null,
+        "vertical": null,
+        "wrap_text": false
+      },
+      "border": {
+        "left": null,
+        "right": null,
+        "top": null,
+        "bottom": {
+          "style": "thin"
+        }
+      }
+    },
+    "G5": {
+      "value": null,
+      "number_format": "General",
+      "font": {
+        "name": "Calibri",
+        "size": 10.0,
+        "bold": false,
+        "italic": false
+      },
+      "alignment": {
+        "horizontal": null,
+        "vertical": null,
+        "wrap_text": false
+      },
+      "border": {
+        "left": null,
+        "right": {
+          "style": "thin"
+        },
+        "top": null,
+        "bottom": {
+          "style": "thin"
+        }
+      }
+    },
+    "A6": {
+      "value": "BILL NO.",
+      "number_format": "General",
+      "font": {
+        "name": "Calibri",
+        "size": 10.0,
+        "bold": false,
+        "italic": false
+      },
+      "alignment": {
+        "horizontal": null,
+        "vertical": "center",
+        "wrap_text": false
+      },
+      "border": {
+        "left": {
+          "style": "thin"
+        },
+        "right": null,
+        "top": {
+          "style": "thin"
+        },
+        "bottom": {
+          "style": "thin"
+        }
+      }
+    },
+    "B6": {
+      "value": "SB-011",
+      "number_format": "General",
+      "font": {
+        "name": "Calibri",
+        "size": 10.0,
+        "bold": false,
+        "italic": false
+      },
+      "alignment": {
+        "horizontal": "center",
+        "vertical": "center",
+        "wrap_text": false
+      },
+      "border": {
+        "left": null,
+        "right": {
+          "style": "thin"
+        },
+        "top": {
+          "style": "thin"
+        },
+        "bottom": {
+          "style": "thin"
+        }
+      }
+    },
+    "C6": {
+      "value": "ACC NO. : 88680100014271",
+      "number_format": "General",
+      "font": {
+        "name": "Calibri",
+        "size": 10.0,
+        "bold": false,
+        "italic": false
+      },
+      "alignment": {
+        "horizontal": "center",
+        "vertical": "center",
+        "wrap_text": false
+      },
+      "border": {
+        "left": null,
+        "right": null,
+        "top": {
+          "style": "thin"
+        },
+        "bottom": {
+          "style": "thin"
+        }
+      }
+    },
+    "D6": {
+      "value": null,
+      "number_format": "General",
+      "font": {
+        "name": "Calibri",
+        "size": 10.0,
+        "bold": false,
+        "italic": false
+      },
+      "alignment": {
+        "horizontal": null,
+        "vertical": null,
+        "wrap_text": false
+      },
+      "border": {
+        "left": null,
+        "right": null,
+        "top": {
+          "style": "thin"
+        },
+        "bottom": {
+          "style": "thin"
+        }
+      }
+    },
+    "E6": {
+      "value": null,
+      "number_format": "General",
+      "font": {
+        "name": "Calibri",
+        "size": 10.0,
+        "bold": false,
+        "italic": false
+      },
+      "alignment": {
+        "horizontal": null,
+        "vertical": null,
+        "wrap_text": false
+      },
+      "border": {
+        "left": null,
+        "right": null,
+        "top": {
+          "style": "thin"
+        },
+        "bottom": {
+          "style": "thin"
+        }
+      }
+    },
+    "F6": {
+      "value": "DATE  :      ",
+      "number_format": "d-mmm-yy",
+      "font": {
+        "name": "Calibri",
+        "size": 10.0,
+        "bold": false,
+        "italic": false
+      },
+      "alignment": {
+        "horizontal": "center",
+        "vertical": "center",
+        "wrap_text": false
+      },
+      "border": {
+        "left": {
+          "style": "thin"
+        },
+        "right": null,
+        "top": {
+          "style": "thin"
+        },
+        "bottom": {
+          "style": "thin"
+        }
+      }
+    },
+    "G6": {
+      "value": null,
+      "number_format": "General",
+      "font": {
+        "name": "Calibri",
+        "size": 10.0,
+        "bold": false,
+        "italic": false
+      },
+      "alignment": {
+        "horizontal": null,
+        "vertical": null,
+        "wrap_text": false
+      },
+      "border": {
+        "left": null,
+        "right": {
+          "style": "thin"
+        },
+        "top": {
+          "style": "thin"
+        },
+        "bottom": {
+          "style": "thin"
+        }
+      }
+    },
+    "A7": {
+      "value": null,
+      "number_format": "General",
+      "font": {
+        "name": "Calibri",
+        "size": 10.0,
+        "bold": false,
+        "italic": false
+      },
+      "alignment": {
+        "horizontal": "center",
+        "vertical": "center",
+        "wrap_text": false
+      },
+      "border": {
+        "left": {
+          "style": "thin"
+        },
+        "right": null,
+        "top": {
+          "style": "thin"
+        },
+        "bottom": {
+          "style": "thin"
+        }
+      }
+    },
+    "B7": {
+      "value": null,
+      "number_format": "General",
+      "font": {
+        "name": "Calibri",
+        "size": 10.0,
+        "bold": false,
+        "italic": false
+      },
+      "alignment": {
+        "horizontal": null,
+        "vertical": null,
+        "wrap_text": false
+      },
+      "border": {
+        "left": null,
+        "right": null,
+        "top": null,
+        "bottom": {
+          "style": "thin"
+        }
+      }
+    },
+    "C7": {
+      "value": null,
+      "number_format": "General",
+      "font": {
+        "name": "Calibri",
+        "size": 10.0,
+        "bold": false,
+        "italic": false
+      },
+      "alignment": {
+        "horizontal": null,
+        "vertical": null,
+        "wrap_text": false
+      },
+      "border": {
+        "left": null,
+        "right": null,
+        "top": null,
+        "bottom": {
+          "style": "thin"
+        }
+      }
+    },
+    "D7": {
+      "value": null,
+      "number_format": "General",
+      "font": {
+        "name": "Calibri",
+        "size": 10.0,
+        "bold": false,
+        "italic": false
+      },
+      "alignment": {
+        "horizontal": null,
+        "vertical": null,
+        "wrap_text": false
+      },
+      "border": {
+        "left": null,
+        "right": null,
+        "top": null,
+        "bottom": {
+          "style": "thin"
+        }
+      }
+    },
+    "E7": {
+      "value": null,
+      "number_format": "General",
+      "font": {
+        "name": "Calibri",
+        "size": 10.0,
+        "bold": false,
+        "italic": false
+      },
+      "alignment": {
+        "horizontal": null,
+        "vertical": null,
+        "wrap_text": false
+      },
+      "border": {
+        "left": null,
+        "right": null,
+        "top": null,
+        "bottom": {
+          "style": "thin"
+        }
+      }
+    },
+    "F7": {
+      "value": null,
+      "number_format": "General",
+      "font": {
+        "name": "Calibri",
+        "size": 10.0,
+        "bold": false,
+        "italic": false
+      },
+      "alignment": {
+        "horizontal": null,
+        "vertical": null,
+        "wrap_text": false
+      },
+      "border": {
+        "left": null,
+        "right": null,
+        "top": null,
+        "bottom": {
+          "style": "thin"
+        }
+      }
+    },
+    "G7": {
+      "value": null,
+      "number_format": "General",
+      "font": {
+        "name": "Calibri",
+        "size": 10.0,
+        "bold": false,
+        "italic": false
+      },
+      "alignment": {
+        "horizontal": null,
+        "vertical": null,
+        "wrap_text": false
+      },
+      "border": {
+        "left": null,
+        "right": {
+          "style": "thin"
+        },
+        "top": null,
+        "bottom": {
+          "style": "thin"
+        }
+      }
+    },
+    "A8": {
+      "value": "TO",
+      "number_format": "General",
+      "font": {
+        "name": "Calibri",
+        "size": 10.0,
+        "bold": false,
+        "italic": false
+      },
+      "alignment": {
+        "horizontal": "right",
+        "vertical": "center",
+        "wrap_text": false
+      },
+      "border": {
+        "left": {
+          "style": "thin"
+        },
+        "right": null,
+        "top": {
+          "style": "thin"
+        },
+        "bottom": {
+          "style": "thin"
+        }
+      }
+    },
+    "B8": {
+      "value": null,
+      "number_format": "General",
+      "font": {
+        "name": "Calibri",
+        "size": 10.0,
+        "bold": false,
+        "italic": false
+      },
+      "alignment": {
+        "horizontal": null,
+        "vertical": null,
+        "wrap_text": false
+      },
+      "border": {
+        "left": null,
+        "right": {
+          "style": "thin"
+        },
+        "top": {
+          "style": "thin"
+        },
+        "bottom": {
+          "style": "thin"
+        }
+      }
+    },
+    "C8": {
+      "value": "SIDHU BROTHERS",
+      "number_format": "General",
+      "font": {
+        "name": "Calibri",
+        "size": 10.0,
+        "bold": false,
+        "italic": false
+      },
+      "alignment": {
+        "horizontal": "center",
+        "vertical": "center",
+        "wrap_text": false
+      },
+      "border": {
+        "left": {
+          "style": "thin"
+        },
+        "right": null,
+        "top": {
+          "style": "thin"
+        },
+        "bottom": {
+          "style": "thin"
+        }
+      }
+    },
+    "D8": {
+      "value": null,
+      "number_format": "General",
+      "font": {
+        "name": "Calibri",
+        "size": 10.0,
+        "bold": false,
+        "italic": false
+      },
+      "alignment": {
+        "horizontal": null,
+        "vertical": null,
+        "wrap_text": false
+      },
+      "border": {
+        "left": null,
+        "right": null,
+        "top": {
+          "style": "thin"
+        },
+        "bottom": {
+          "style": "thin"
+        }
+      }
+    },
+    "E8": {
+      "value": null,
+      "number_format": "General",
+      "font": {
+        "name": "Calibri",
+        "size": 10.0,
+        "bold": false,
+        "italic": false
+      },
+      "alignment": {
+        "horizontal": null,
+        "vertical": null,
+        "wrap_text": false
+      },
+      "border": {
+        "left": null,
+        "right": null,
+        "top": {
+          "style": "thin"
+        },
+        "bottom": {
+          "style": "thin"
+        }
+      }
+    },
+    "F8": {
+      "value": null,
+      "number_format": "General",
+      "font": {
+        "name": "Calibri",
+        "size": 10.0,
+        "bold": false,
+        "italic": false
+      },
+      "alignment": {
+        "horizontal": null,
+        "vertical": null,
+        "wrap_text": false
+      },
+      "border": {
+        "left": null,
+        "right": null,
+        "top": {
+          "style": "thin"
+        },
+        "bottom": {
+          "style": "thin"
+        }
+      }
+    },
+    "G8": {
+      "value": null,
+      "number_format": "General",
+      "font": {
+        "name": "Calibri",
+        "size": 10.0,
+        "bold": false,
+        "italic": false
+      },
+      "alignment": {
+        "horizontal": null,
+        "vertical": null,
+        "wrap_text": false
+      },
+      "border": {
+        "left": null,
+        "right": {
+          "style": "thin"
+        },
+        "top": {
+          "style": "thin"
+        },
+        "bottom": {
+          "style": "thin"
+        }
+      }
+    },
+    "A9": {
+      "value": "ADDRESS",
+      "number_format": "General",
+      "font": {
+        "name": "Calibri",
+        "size": 10.0,
+        "bold": false,
+        "italic": false
+      },
+      "alignment": {
+        "horizontal": "right",
+        "vertical": "center",
+        "wrap_text": false
+      },
+      "border": {
+        "left": {
+          "style": "thin"
+        },
+        "right": null,
+        "top": {
+          "style": "thin"
+        },
+        "bottom": {
+          "style": "thin"
+        }
+      }
+    },
+    "B9": {
+      "value": null,
+      "number_format": "General",
+      "font": {
+        "name": "Calibri",
+        "size": 10.0,
+        "bold": false,
+        "italic": false
+      },
+      "alignment": {
+        "horizontal": null,
+        "vertical": null,
+        "wrap_text": false
+      },
+      "border": {
+        "left": null,
+        "right": {
+          "style": "thin"
+        },
+        "top": {
+          "style": "thin"
+        },
+        "bottom": {
+          "style": "thin"
+        }
+      }
+    },
+    "C9": {
+      "value": "RAMANDI ROAD, BHAMMA KALAN (MANSA)",
+      "number_format": "General",
+      "font": {
+        "name": "Calibri",
+        "size": 10.0,
+        "bold": false,
+        "italic": false
+      },
+      "alignment": {
+        "horizontal": "center",
+        "vertical": "center",
+        "wrap_text": false
+      },
+      "border": {
+        "left": {
+          "style": "thin"
+        },
+        "right": null,
+        "top": {
+          "style": "thin"
+        },
+        "bottom": {
+          "style": "thin"
+        }
+      }
+    },
+    "D9": {
+      "value": null,
+      "number_format": "General",
+      "font": {
+        "name": "Calibri",
+        "size": 10.0,
+        "bold": false,
+        "italic": false
+      },
+      "alignment": {
+        "horizontal": null,
+        "vertical": null,
+        "wrap_text": false
+      },
+      "border": {
+        "left": null,
+        "right": null,
+        "top": {
+          "style": "thin"
+        },
+        "bottom": {
+          "style": "thin"
+        }
+      }
+    },
+    "E9": {
+      "value": null,
+      "number_format": "General",
+      "font": {
+        "name": "Calibri",
+        "size": 10.0,
+        "bold": false,
+        "italic": false
+      },
+      "alignment": {
+        "horizontal": null,
+        "vertical": null,
+        "wrap_text": false
+      },
+      "border": {
+        "left": null,
+        "right": null,
+        "top": {
+          "style": "thin"
+        },
+        "bottom": {
+          "style": "thin"
+        }
+      }
+    },
+    "F9": {
+      "value": null,
+      "number_format": "General",
+      "font": {
+        "name": "Calibri",
+        "size": 10.0,
+        "bold": false,
+        "italic": false
+      },
+      "alignment": {
+        "horizontal": null,
+        "vertical": null,
+        "wrap_text": false
+      },
+      "border": {
+        "left": null,
+        "right": null,
+        "top": {
+          "style": "thin"
+        },
+        "bottom": {
+          "style": "thin"
+        }
+      }
+    },
+    "G9": {
+      "value": null,
+      "number_format": "General",
+      "font": {
+        "name": "Calibri",
+        "size": 10.0,
+        "bold": false,
+        "italic": false
+      },
+      "alignment": {
+        "horizontal": null,
+        "vertical": null,
+        "wrap_text": false
+      },
+      "border": {
+        "left": null,
+        "right": {
+          "style": "thin"
+        },
+        "top": {
+          "style": "thin"
+        },
+        "bottom": {
+          "style": "thin"
+        }
+      }
+    },
+    "A10": {
+      "value": "GSTIN",
+      "number_format": "General",
+      "font": {
+        "name": "Calibri",
+        "size": 10.0,
+        "bold": false,
+        "italic": false
+      },
+      "alignment": {
+        "horizontal": "right",
+        "vertical": "center",
+        "wrap_text": false
+      },
+      "border": {
+        "left": {
+          "style": "thin"
+        },
+        "right": null,
+        "top": {
+          "style": "thin"
+        },
+        "bottom": {
+          "style": "thin"
+        }
+      }
+    },
+    "B10": {
+      "value": null,
+      "number_format": "General",
+      "font": {
+        "name": "Calibri",
+        "size": 10.0,
+        "bold": false,
+        "italic": false
+      },
+      "alignment": {
+        "horizontal": null,
+        "vertical": null,
+        "wrap_text": false
+      },
+      "border": {
+        "left": null,
+        "right": {
+          "style": "thin"
+        },
+        "top": {
+          "style": "thin"
+        },
+        "bottom": {
+          "style": "thin"
+        }
+      }
+    },
+    "C10": {
+      "value": "UDYAM-PB-13-0028088",
+      "number_format": "General",
+      "font": {
+        "name": "Calibri",
+        "size": 10.0,
+        "bold": false,
+        "italic": false
+      },
+      "alignment": {
+        "horizontal": null,
+        "vertical": "center",
+        "wrap_text": false
+      },
+      "border": {
+        "left": {
+          "style": "thin"
+        },
+        "right": null,
+        "top": {
+          "style": "thin"
+        },
+        "bottom": {
+          "style": "thin"
+        }
+      }
+    },
+    
+    "D10": {
+      "value": null,
+      "number_format": "General",
+      "font": {
+        "name": "Calibri",
+        "size": 10.0,
+        "bold": false,
+        "italic": false
+      },
+      "alignment": {
+        "horizontal": "center",
+        "vertical": "center",
+        "wrap_text": false
+      },
+      "border": {
+        "left": null,
+        "right": null,
+        "top": {
+          "style": "thin"
+        },
+        "bottom": {
+          "style": "thin"
+        }
+      }
+    },
+    "E10": {
+      "value": null,
+      "number_format": "General",
+      "font": {
+        "name": "Calibri",
+        "size": 10.0,
+        "bold": false,
+        "italic": false
+      },
+      "alignment": {
+        "horizontal": "center",
+        "vertical": "center",
+        "wrap_text": false
+      },
+      "border": {
+        "left": null,
+        "right": null,
+        "top": {
+          "style": "thin"
+        },
+        "bottom": {
+          "style": "thin"
+        }
+      }
+    },
+    "F10": {
+      "value": "HSN CODE",
+      "number_format": "General",
+      "font": {
+        "name": "Calibri",
+        "size": 10.0,
+        "bold": false,
+        "italic": false
+      },
+      "alignment": {
+        "horizontal": null,
+        "vertical": null,
+        "wrap_text": false
+      },
+      "border": {
+        "left": {
+          "style": "thin"
+        },
+        "right": null,
+        "top": {
+          "style": "thin"
+        },
+        "bottom": {
+          "style": "thin"
+        }
+      }
+    },
+    "G10": {
+      "value": null,
+      "number_format": "General",
+      "font": {
+        "name": "Calibri",
+        "size": 10.0,
+        "bold": false,
+        "italic": false
+      },
+      "alignment": {
+        "horizontal": null,
+        "vertical": null,
+        "wrap_text": false
+      },
+      "border": {
+        "left": null,
+        "right": {
+          "style": "thin"
+        },
+        "top": {
+          "style": "thin"
+        },
+        "bottom": {
+          "style": "thin"
+        }
+      }
+    },
+    "A11": {
+      "value": null,
+      "number_format": "General",
+      "font": {
+        "name": "Calibri",
+        "size": 10.0,
+        "bold": false,
+        "italic": false
+      },
+      "alignment": {
+        "horizontal": "center",
+        "vertical": "center",
+        "wrap_text": false
+      },
+      "border": {
+        "left": {
+          "style": "thin"
+        },
+        "right": {
+          "style": "thin"
+        },
+        "top": {
+          "style": "thin"
+        },
+        "bottom": {
+          "style": "thin"
+        }
+      }
+    },
+    "B11": {
+      "value": null,
+      "number_format": "General",
+      "font": {
+        "name": "Calibri",
+        "size": 10.0,
+        "bold": false,
+        "italic": false
+      },
+      "alignment": {
+        "horizontal": null,
+        "vertical": null,
+        "wrap_text": false
+      },
+      "border": {
+        "left": null,
+        "right": null,
+        "top": {
+          "style": "thin"
+        },
+        "bottom": {
+          "style": "thin"
+        }
+      }
+    },
+    "C11": {
+      "value": null,
+      "number_format": "General",
+      "font": {
+        "name": "Calibri",
+        "size": 10.0,
+        "bold": false,
+        "italic": false
+      },
+      "alignment": {
+        "horizontal": null,
+        "vertical": null,
+        "wrap_text": false
+      },
+      "border": {
+        "left": null,
+        "right": null,
+        "top": {
+          "style": "thin"
+        },
+        "bottom": {
+          "style": "thin"
+        }
+      }
+    },
+    "D11": {
+      "value": null,
+      "number_format": "General",
+      "font": {
+        "name": "Calibri",
+        "size": 10.0,
+        "bold": false,
+        "italic": false
+      },
+      "alignment": {
+        "horizontal": null,
+        "vertical": null,
+        "wrap_text": false
+      },
+      "border": {
+        "left": null,
+        "right": null,
+        "top": {
+          "style": "thin"
+        },
+        "bottom": {
+          "style": "thin"
+        }
+      }
+    },
+    "E11": {
+      "value": null,
+      "number_format": "General",
+      "font": {
+        "name": "Calibri",
+        "size": 10.0,
+        "bold": false,
+        "italic": false
+      },
+      "alignment": {
+        "horizontal": null,
+        "vertical": null,
+        "wrap_text": false
+      },
+      "border": {
+        "left": null,
+        "right": null,
+        "top": {
+          "style": "thin"
+        },
+        "bottom": {
+          "style": "thin"
+        }
+      }
+    },
+    "F11": {
+      "value": null,
+      "number_format": "General",
+      "font": {
+        "name": "Calibri",
+        "size": 10.0,
+        "bold": false,
+        "italic": false
+      },
+      "alignment": {
+        "horizontal": null,
+        "vertical": null,
+        "wrap_text": false
+      },
+      "border": {
+        "left": null,
+        "right": null,
+        "top": {
+          "style": "thin"
+        },
+        "bottom": {
+          "style": "thin"
+        }
+      }
+    },
+    "G11": {
+      "value": null,
+      "number_format": "General",
+      "font": {
+        "name": "Calibri",
+        "size": 10.0,
+        "bold": false,
+        "italic": false
+      },
+      "alignment": {
+        "horizontal": null,
+        "vertical": null,
+        "wrap_text": false
+      },
+      "border": {
+        "left": null,
+        "right": {
+          "style": "thin"
+        },
+        "top": {
+          "style": "thin"
+        },
+        "bottom": {
+          "style": "thin"
+        }
+      }
+    },
+    "A12": {
+      "value": "S NO",
+      "number_format": "General",
+      "font": {
+        "name": "Calibri",
+        "size": 10.0,
+        "bold": true,
+        "italic": false
+      },
+      "alignment": {
+        "horizontal": "center",
+        "vertical": "center",
+        "wrap_text": false
+      },
+      "border": {
+        "left": {
+          "style": "thin"
+        },
+        "right": {
+          "style": "thin"
+        },
+        "top": {
+          "style": "thin"
+        },
+        "bottom": null
+      }
+    },
+    "B12": {
+      "value": "PARTICULARS",
+      "number_format": "General",
+      "font": {
+        "name": "Calibri",
+        "size": 10.0,
+        "bold": true,
+        "italic": false
+      },
+      "alignment": {
+        "horizontal": "center",
+        "vertical": "center",
+        "wrap_text": false
+      },
+      "border": {
+        "left": {
+          "style": "thin"
+        },
+        "right": null,
+        "top": {
+          "style": "thin"
+        },
+        "bottom": null
+      }
+    },
+    "C12": {
+      "value": null,
+      "number_format": "General",
+      "font": {
+        "name": "Calibri",
+        "size": 10.0,
+        "bold": false,
+        "italic": false
+      },
+      "alignment": {
+        "horizontal": null,
+        "vertical": null,
+        "wrap_text": false
+      },
+      "border": {
+        "left": null,
+        "right": {
+          "style": "thin"
+        },
+        "top": {
+          "style": "thin"
+        },
+        "bottom": null
+      }
+    },
+    "D12": {
+      "value": "QTY IN QTL",
+      "number_format": "General",
+      "font": {
+        "name": "Calibri",
+        "size": 10.0,
+        "bold": true,
+        "italic": false
+      },
+      "alignment": {
+        "horizontal": "center",
+        "vertical": "center",
+        "wrap_text": false
+      },
+      "border": {
+        "left": {
+          "style": "thin"
+        },
+        "right": {
+          "style": "thin"
+        },
+        "top": {
+          "style": "thin"
+        },
+        "bottom": {
+          "style": "thin"
+        }
+      }
+    },
+    "E12": {
+      "value": "RATE",
+      "number_format": "General",
+      "font": {
+        "name": "Calibri",
+        "size": 10.0,
+        "bold": true,
+        "italic": false
+      },
+      "alignment": {
+        "horizontal": "center",
+        "vertical": "center",
+        "wrap_text": false
+      },
+      "border": {
+        "left": {
+          "style": "thin"
+        },
+        "right": {
+          "style": "thin"
+        },
+        "top": {
+          "style": "thin"
+        },
+        "bottom": {
+          "style": "thin"
+        }
+      }
+    },
+    "F12": {
+      "value": "AMOUNT",
+      "number_format": "General",
+      "font": {
+        "name": "Calibri",
+        "size": 10.0,
+        "bold": true,
+        "italic": false
+      },
+      "alignment": {
+        "horizontal": "center",
+        "vertical": "center",
+        "wrap_text": false
+      },
+      "border": {
+        "left": {
+          "style": "thin"
+        },
+        "right": null,
+        "top": {
+          "style": "thin"
+        },
+        "bottom": {
+          "style": "thin"
+        }
+      }
+    },
+    "G12": {
+      "value": null,
+      "number_format": "General",
+      "font": {
+        "name": "Calibri",
+        "size": 10.0,
+        "bold": false,
+        "italic": false
+      },
+      "alignment": {
+        "horizontal": null,
+        "vertical": null,
+        "wrap_text": false
+      },
+      "border": {
+        "left": null,
+        "right": {
+          "style": "thin"
+        },
+        "top": {
+          "style": "thin"
+        },
+        "bottom": {
+          "style": "thin"
+        }
+      }
+    },
+    "A13": {
+      "value": 1,
+      "number_format": "General",
+      "font": {
+        "name": "Calibri",
+        "size": 10.0,
+        "bold": false,
+        "italic": false
+      },
+      "alignment": {
+        "horizontal": "center",
+        "vertical": "top",
+        "wrap_text": false
+      },
+      "border": {
+        "left": {
+          "style": "thin"
+        },
+        "right": {
+          "style": "thin"
+        },
+        "top": {
+          "style": "thin"
+        },
+        "bottom": null
+      }
+    },
+    "B13": {
+      "value": "PADDY BALES",
+      "number_format": "General",
+      "font": {
+        "name": "Calibri",
+        "size": 10.0,
+        "bold": false,
+        "italic": false
+      },
+      "alignment": {
+        "horizontal": "center",
+        "vertical": "top",
+        "wrap_text": false
+      },
+      "border": {
+        "left": {
+          "style": "thin"
+        },
+        "right": null,
+        "top": {
+          "style": "thin"
+        },
+        "bottom": null
+      }
+    },
+    "C13": {
+      "value": null,
+      "number_format": "General",
+      "font": {
+        "name": "Calibri",
+        "size": 10.0,
+        "bold": false,
+        "italic": false
+      },
+      "alignment": {
+        "horizontal": null,
+        "vertical": null,
+        "wrap_text": false
+      },
+      "border": {
+        "left": null,
+        "right": {
+          "style": "thin"
+        },
+        "top": {
+          "style": "thin"
+        },
+        "bottom": null
+      }
+    },
+    "D13": {
+      "value": 10285.714,
+      "number_format": "General",
+      "font": {
+        "name": "Calibri",
+        "size": 10.0,
+        "bold": false,
+        "italic": false
+      },
+      "alignment": {
+        "horizontal": "center",
+        "vertical": "top",
+        "wrap_text": false
+      },
+      "border": {
+        "left": null,
+        "right": {
+          "style": "thin"
+        },
+        "top": {
+          "style": "thin"
+        },
+        "bottom": null
+      }
+    },
+    "E13": {
+      "value": 175,
+      "number_format": "General",
+      "font": {
+        "name": "Calibri",
+        "size": 10.0,
+        "bold": false,
+        "italic": false
+      },
+      "alignment": {
+        "horizontal": "center",
+        "vertical": "top",
+        "wrap_text": false
+      },
+      "border": {
+        "left": {
+          "style": "thin"
+        },
+        "right": {
+          "style": "thin"
+        },
+        "top": {
+          "style": "thin"
+        },
+        "bottom": null
+      }
+    },
+    "F13": {
+      "value": "=D13*E13",
+      "number_format": "#,##0",
+      "font": {
+        "name": "Calibri",
+        "size": 10.0,
+        "bold": false,
+        "italic": false
+      },
+      "alignment": {
+        "horizontal": "center",
+        "vertical": "top",
+        "wrap_text": false
+      },
+      "border": {
+        "left": null,
+        "right": null,
+        "top": {
+          "style": "thin"
+        },
+        "bottom": null
+      }
+    },
+    "G13": {
+      "value": null,
+      "number_format": "General",
+      "font": {
+        "name": "Calibri",
+        "size": 10.0,
+        "bold": false,
+        "italic": false
+      },
+      "alignment": {
+        "horizontal": null,
+        "vertical": null,
+        "wrap_text": false
+      },
+      "border": {
+        "left": null,
+        "right": {
+          "style": "thin"
+        },
+        "top": {
+          "style": "thin"
+        },
+        "bottom": null
+      }
+    },
+    "A14": {
+      "value": null,
+      "number_format": "General",
+      "font": {
+        "name": "Calibri",
+        "size": 10.0,
+        "bold": false,
+        "italic": false
+      },
+      "alignment": {
+        "horizontal": null,
+        "vertical": null,
+        "wrap_text": false
+      },
+      "border": {
+        "left": {
+          "style": "thin"
+        },
+        "right": {
+          "style": "thin"
+        },
+        "top": null,
+        "bottom": null
+      }
+    },
+    "B14": {
+      "value": null,
+      "number_format": "General",
+      "font": {
+        "name": "Calibri",
+        "size": 10.0,
+        "bold": false,
+        "italic": false
+      },
+      "alignment": {
+        "horizontal": null,
+        "vertical": null,
+        "wrap_text": false
+      },
+      "border": {
+        "left": {
+          "style": "thin"
+        },
+        "right": null,
+        "top": null,
+        "bottom": null
+      }
+    },
+    "C14": {
+      "value": null,
+      "number_format": "General",
+      "font": {
+        "name": "Calibri",
+        "size": 10.0,
+        "bold": false,
+        "italic": false
+      },
+      "alignment": {
+        "horizontal": null,
+        "vertical": null,
+        "wrap_text": false
+      },
+      "border": {
+        "left": null,
+        "right": {
+          "style": "thin"
+        },
+        "top": null,
+        "bottom": null
+      }
+    },
+    "D14": {
+      "value": null,
+      "number_format": "General",
+      "font": {
+        "name": "Calibri",
+        "size": 10.0,
+        "bold": false,
+        "italic": false
+      },
+      "alignment": {
+        "horizontal": null,
+        "vertical": null,
+        "wrap_text": false
+      },
+      "border": {
+        "left": null,
+        "right": {
+          "style": "thin"
+        },
+        "top": null,
+        "bottom": null
+      }
+    },
+    "E14": {
+      "value": null,
+      "number_format": "General",
+      "font": {
+        "name": "Calibri",
+        "size": 10.0,
+        "bold": false,
+        "italic": false
+      },
+      "alignment": {
+        "horizontal": null,
+        "vertical": null,
+        "wrap_text": false
+      },
+      "border": {
+        "left": {
+          "style": "thin"
+        },
+        "right": {
+          "style": "thin"
+        },
+        "top": null,
+        "bottom": null
+      }
+    },
+    "F14": {
+      "value": null,
+      "number_format": "General",
+      "font": {
+        "name": "Calibri",
+        "size": 10.0,
+        "bold": false,
+        "italic": false
+      },
+      "alignment": {
+        "horizontal": null,
+        "vertical": null,
+        "wrap_text": false
+      },
+      "border": {
+        "left": {
+          "style": "thin"
+        },
+        "right": null,
+        "top": null,
+        "bottom": null
+      }
+    },
+    "G14": {
+      "value": null,
+      "number_format": "General",
+      "font": {
+        "name": "Calibri",
+        "size": 10.0,
+        "bold": false,
+        "italic": false
+      },
+      "alignment": {
+        "horizontal": null,
+        "vertical": null,
+        "wrap_text": false
+      },
+      "border": {
+        "left": null,
+        "right": {
+          "style": "thin"
+        },
+        "top": null,
+        "bottom": null
+      }
+    },
+    "A15": {
+      "value": null,
+      "number_format": "General",
+      "font": {
+        "name": "Calibri",
+        "size": 10.0,
+        "bold": false,
+        "italic": false
+      },
+      "alignment": {
+        "horizontal": null,
+        "vertical": null,
+        "wrap_text": false
+      },
+      "border": {
+        "left": {
+          "style": "thin"
+        },
+        "right": {
+          "style": "thin"
+        },
+        "top": null,
+        "bottom": null
+      }
+    },
+    "B15": {
+      "value": null,
+      "number_format": "General",
+      "font": {
+        "name": "Calibri",
+        "size": 10.0,
+        "bold": false,
+        "italic": false
+      },
+      "alignment": {
+        "horizontal": null,
+        "vertical": null,
+        "wrap_text": false
+      },
+      "border": {
+        "left": {
+          "style": "thin"
+        },
+        "right": null,
+        "top": null,
+        "bottom": null
+      }
+    },
+    "C15": {
+      "value": null,
+      "number_format": "General",
+      "font": {
+        "name": "Calibri",
+        "size": 10.0,
+        "bold": false,
+        "italic": false
+      },
+      "alignment": {
+        "horizontal": null,
+        "vertical": null,
+        "wrap_text": false
+      },
+      "border": {
+        "left": null,
+        "right": {
+          "style": "thin"
+        },
+        "top": null,
+        "bottom": null
+      }
+    },
+    "D15": {
+      "value": null,
+      "number_format": "General",
+      "font": {
+        "name": "Calibri",
+        "size": 10.0,
+        "bold": false,
+        "italic": false
+      },
+      "alignment": {
+        "horizontal": null,
+        "vertical": null,
+        "wrap_text": false
+      },
+      "border": {
+        "left": null,
+        "right": {
+          "style": "thin"
+        },
+        "top": null,
+        "bottom": null
+      }
+    },
+    "E15": {
+      "value": null,
+      "number_format": "General",
+      "font": {
+        "name": "Calibri",
+        "size": 10.0,
+        "bold": false,
+        "italic": false
+      },
+      "alignment": {
+        "horizontal": null,
+        "vertical": null,
+        "wrap_text": false
+      },
+      "border": {
+        "left": {
+          "style": "thin"
+        },
+        "right": {
+          "style": "thin"
+        },
+        "top": null,
+        "bottom": null
+      }
+    },
+    "F15": {
+      "value": null,
+      "number_format": "General",
+      "font": {
+        "name": "Calibri",
+        "size": 10.0,
+        "bold": false,
+        "italic": false
+      },
+      "alignment": {
+        "horizontal": null,
+        "vertical": null,
+        "wrap_text": false
+      },
+      "border": {
+        "left": {
+          "style": "thin"
+        },
+        "right": null,
+        "top": null,
+        "bottom": null
+      }
+    },
+    "G15": {
+      "value": null,
+      "number_format": "General",
+      "font": {
+        "name": "Calibri",
+        "size": 10.0,
+        "bold": false,
+        "italic": false
+      },
+      "alignment": {
+        "horizontal": null,
+        "vertical": null,
+        "wrap_text": false
+      },
+      "border": {
+        "left": null,
+        "right": {
+          "style": "thin"
+        },
+        "top": null,
+        "bottom": null
+      }
+    },
+    "A16": {
+      "value": null,
+      "number_format": "General",
+      "font": {
+        "name": "Calibri",
+        "size": 10.0,
+        "bold": false,
+        "italic": false
+      },
+      "alignment": {
+        "horizontal": null,
+        "vertical": null,
+        "wrap_text": false
+      },
+      "border": {
+        "left": {
+          "style": "thin"
+        },
+        "right": {
+          "style": "thin"
+        },
+        "top": null,
+        "bottom": null
+      }
+    },
+    "B16": {
+      "value": null,
+      "number_format": "General",
+      "font": {
+        "name": "Calibri",
+        "size": 10.0,
+        "bold": false,
+        "italic": false
+      },
+      "alignment": {
+        "horizontal": null,
+        "vertical": null,
+        "wrap_text": false
+      },
+      "border": {
+        "left": {
+          "style": "thin"
+        },
+        "right": null,
+        "top": null,
+        "bottom": null
+      }
+    },
+    "C16": {
+      "value": null,
+      "number_format": "General",
+      "font": {
+        "name": "Calibri",
+        "size": 10.0,
+        "bold": false,
+        "italic": false
+      },
+      "alignment": {
+        "horizontal": null,
+        "vertical": null,
+        "wrap_text": false
+      },
+      "border": {
+        "left": null,
+        "right": {
+          "style": "thin"
+        },
+        "top": null,
+        "bottom": null
+      }
+    },
+    "D16": {
+      "value": null,
+      "number_format": "General",
+      "font": {
+        "name": "Calibri",
+        "size": 10.0,
+        "bold": false,
+        "italic": false
+      },
+      "alignment": {
+        "horizontal": null,
+        "vertical": null,
+        "wrap_text": false
+      },
+      "border": {
+        "left": null,
+        "right": {
+          "style": "thin"
+        },
+        "top": null,
+        "bottom": null
+      }
+    },
+    "E16": {
+      "value": null,
+      "number_format": "General",
+      "font": {
+        "name": "Calibri",
+        "size": 10.0,
+        "bold": false,
+        "italic": false
+      },
+      "alignment": {
+        "horizontal": null,
+        "vertical": null,
+        "wrap_text": false
+      },
+      "border": {
+        "left": {
+          "style": "thin"
+        },
+        "right": {
+          "style": "thin"
+        },
+        "top": null,
+        "bottom": null
+      }
+    },
+    "F16": {
+      "value": null,
+      "number_format": "General",
+      "font": {
+        "name": "Calibri",
+        "size": 10.0,
+        "bold": false,
+        "italic": false
+      },
+      "alignment": {
+        "horizontal": null,
+        "vertical": null,
+        "wrap_text": false
+      },
+      "border": {
+        "left": {
+          "style": "thin"
+        },
+        "right": null,
+        "top": null,
+        "bottom": null
+      }
+    },
+    "G16": {
+      "value": null,
+      "number_format": "General",
+      "font": {
+        "name": "Calibri",
+        "size": 10.0,
+        "bold": false,
+        "italic": false
+      },
+      "alignment": {
+        "horizontal": null,
+        "vertical": null,
+        "wrap_text": false
+      },
+      "border": {
+        "left": null,
+        "right": {
+          "style": "thin"
+        },
+        "top": null,
+        "bottom": null
+      }
+    },
+    "A17": {
+      "value": null,
+      "number_format": "General",
+      "font": {
+        "name": "Calibri",
+        "size": 10.0,
+        "bold": false,
+        "italic": false
+      },
+      "alignment": {
+        "horizontal": null,
+        "vertical": null,
+        "wrap_text": false
+      },
+      "border": {
+        "left": {
+          "style": "thin"
+        },
+        "right": {
+          "style": "thin"
+        },
+        "top": null,
+        "bottom": null
+      }
+    },
+    "B17": {
+      "value": null,
+      "number_format": "General",
+      "font": {
+        "name": "Calibri",
+        "size": 10.0,
+        "bold": false,
+        "italic": false
+      },
+      "alignment": {
+        "horizontal": null,
+        "vertical": null,
+        "wrap_text": false
+      },
+      "border": {
+        "left": {
+          "style": "thin"
+        },
+        "right": null,
+        "top": null,
+        "bottom": null
+      }
+    },
+    "C17": {
+      "value": null,
+      "number_format": "General",
+      "font": {
+        "name": "Calibri",
+        "size": 10.0,
+        "bold": false,
+        "italic": false
+      },
+      "alignment": {
+        "horizontal": null,
+        "vertical": null,
+        "wrap_text": false
+      },
+      "border": {
+        "left": null,
+        "right": {
+          "style": "thin"
+        },
+        "top": null,
+        "bottom": null
+      }
+    },
+    "D17": {
+      "value": null,
+      "number_format": "General",
+      "font": {
+        "name": "Calibri",
+        "size": 10.0,
+        "bold": false,
+        "italic": false
+      },
+      "alignment": {
+        "horizontal": null,
+        "vertical": null,
+        "wrap_text": false
+      },
+      "border": {
+        "left": null,
+        "right": {
+          "style": "thin"
+        },
+        "top": null,
+        "bottom": null
+      }
+    },
+    "E17": {
+      "value": null,
+      "number_format": "General",
+      "font": {
+        "name": "Calibri",
+        "size": 10.0,
+        "bold": false,
+        "italic": false
+      },
+      "alignment": {
+        "horizontal": null,
+        "vertical": null,
+        "wrap_text": false
+      },
+      "border": {
+        "left": {
+          "style": "thin"
+        },
+        "right": {
+          "style": "thin"
+        },
+        "top": null,
+        "bottom": null
+      }
+    },
+    "F17": {
+      "value": null,
+      "number_format": "General",
+      "font": {
+        "name": "Calibri",
+        "size": 10.0,
+        "bold": false,
+        "italic": false
+      },
+      "alignment": {
+        "horizontal": null,
+        "vertical": null,
+        "wrap_text": false
+      },
+      "border": {
+        "left": {
+          "style": "thin"
+        },
+        "right": null,
+        "top": null,
+        "bottom": null
+      }
+    },
+    "G17": {
+      "value": null,
+      "number_format": "General",
+      "font": {
+        "name": "Calibri",
+        "size": 10.0,
+        "bold": false,
+        "italic": false
+      },
+      "alignment": {
+        "horizontal": null,
+        "vertical": null,
+        "wrap_text": false
+      },
+      "border": {
+        "left": null,
+        "right": {
+          "style": "thin"
+        },
+        "top": null,
+        "bottom": null
+      }
+    },
+    "A18": {
+      "value": null,
+      "number_format": "General",
+      "font": {
+        "name": "Calibri",
+        "size": 10.0,
+        "bold": false,
+        "italic": false
+      },
+      "alignment": {
+        "horizontal": null,
+        "vertical": null,
+        "wrap_text": false
+      },
+      "border": {
+        "left": {
+          "style": "thin"
+        },
+        "right": {
+          "style": "thin"
+        },
+        "top": null,
+        "bottom": null
+      }
+    },
+    "B18": {
+      "value": null,
+      "number_format": "General",
+      "font": {
+        "name": "Calibri",
+        "size": 10.0,
+        "bold": false,
+        "italic": false
+      },
+      "alignment": {
+        "horizontal": null,
+        "vertical": null,
+        "wrap_text": false
+      },
+      "border": {
+        "left": {
+          "style": "thin"
+        },
+        "right": null,
+        "top": null,
+        "bottom": null
+      }
+    },
+    "C18": {
+      "value": null,
+      "number_format": "General",
+      "font": {
+        "name": "Calibri",
+        "size": 10.0,
+        "bold": false,
+        "italic": false
+      },
+      "alignment": {
+        "horizontal": null,
+        "vertical": null,
+        "wrap_text": false
+      },
+      "border": {
+        "left": null,
+        "right": {
+          "style": "thin"
+        },
+        "top": null,
+        "bottom": null
+      }
+    },
+    "D18": {
+      "value": null,
+      "number_format": "General",
+      "font": {
+        "name": "Calibri",
+        "size": 10.0,
+        "bold": false,
+        "italic": false
+      },
+      "alignment": {
+        "horizontal": null,
+        "vertical": null,
+        "wrap_text": false
+      },
+      "border": {
+        "left": null,
+        "right": {
+          "style": "thin"
+        },
+        "top": null,
+        "bottom": null
+      }
+    },
+    "E18": {
+      "value": null,
+      "number_format": "General",
+      "font": {
+        "name": "Calibri",
+        "size": 10.0,
+        "bold": false,
+        "italic": false
+      },
+      "alignment": {
+        "horizontal": null,
+        "vertical": null,
+        "wrap_text": false
+      },
+      "border": {
+        "left": {
+          "style": "thin"
+        },
+        "right": {
+          "style": "thin"
+        },
+        "top": null,
+        "bottom": null
+      }
+    },
+    "F18": {
+      "value": null,
+      "number_format": "General",
+      "font": {
+        "name": "Calibri",
+        "size": 10.0,
+        "bold": false,
+        "italic": false
+      },
+      "alignment": {
+        "horizontal": null,
+        "vertical": null,
+        "wrap_text": false
+      },
+      "border": {
+        "left": {
+          "style": "thin"
+        },
+        "right": null,
+        "top": null,
+        "bottom": null
+      }
+    },
+    "G18": {
+      "value": null,
+      "number_format": "General",
+      "font": {
+        "name": "Calibri",
+        "size": 10.0,
+        "bold": false,
+        "italic": false
+      },
+      "alignment": {
+        "horizontal": null,
+        "vertical": null,
+        "wrap_text": false
+      },
+      "border": {
+        "left": null,
+        "right": {
+          "style": "thin"
+        },
+        "top": null,
+        "bottom": null
+      }
+    },
+    "A19": {
+      "value": null,
+      "number_format": "General",
+      "font": {
+        "name": "Calibri",
+        "size": 10.0,
+        "bold": false,
+        "italic": false
+      },
+      "alignment": {
+        "horizontal": null,
+        "vertical": null,
+        "wrap_text": false
+      },
+      "border": {
+        "left": {
+          "style": "thin"
+        },
+        "right": {
+          "style": "thin"
+        },
+        "top": null,
+        "bottom": null
+      }
+    },
+    "B19": {
+      "value": null,
+      "number_format": "General",
+      "font": {
+        "name": "Calibri",
+        "size": 10.0,
+        "bold": false,
+        "italic": false
+      },
+      "alignment": {
+        "horizontal": null,
+        "vertical": null,
+        "wrap_text": false
+      },
+      "border": {
+        "left": {
+          "style": "thin"
+        },
+        "right": null,
+        "top": null,
+        "bottom": null
+      }
+    },
+    "C19": {
+      "value": null,
+      "number_format": "General",
+      "font": {
+        "name": "Calibri",
+        "size": 10.0,
+        "bold": false,
+        "italic": false
+      },
+      "alignment": {
+        "horizontal": null,
+        "vertical": null,
+        "wrap_text": false
+      },
+      "border": {
+        "left": null,
+        "right": {
+          "style": "thin"
+        },
+        "top": null,
+        "bottom": null
+      }
+    },
+    "D19": {
+      "value": null,
+      "number_format": "General",
+      "font": {
+        "name": "Calibri",
+        "size": 10.0,
+        "bold": false,
+        "italic": false
+      },
+      "alignment": {
+        "horizontal": null,
+        "vertical": null,
+        "wrap_text": false
+      },
+      "border": {
+        "left": null,
+        "right": {
+          "style": "thin"
+        },
+        "top": null,
+        "bottom": null
+      }
+    },
+    "E19": {
+      "value": null,
+      "number_format": "General",
+      "font": {
+        "name": "Calibri",
+        "size": 10.0,
+        "bold": false,
+        "italic": false
+      },
+      "alignment": {
+        "horizontal": null,
+        "vertical": null,
+        "wrap_text": false
+      },
+      "border": {
+        "left": {
+          "style": "thin"
+        },
+        "right": {
+          "style": "thin"
+        },
+        "top": null,
+        "bottom": null
+      }
+    },
+    "F19": {
+      "value": null,
+      "number_format": "General",
+      "font": {
+        "name": "Calibri",
+        "size": 10.0,
+        "bold": false,
+        "italic": false
+      },
+      "alignment": {
+        "horizontal": null,
+        "vertical": null,
+        "wrap_text": false
+      },
+      "border": {
+        "left": {
+          "style": "thin"
+        },
+        "right": null,
+        "top": null,
+        "bottom": null
+      }
+    },
+    "G19": {
+      "value": null,
+      "number_format": "General",
+      "font": {
+        "name": "Calibri",
+        "size": 10.0,
+        "bold": false,
+        "italic": false
+      },
+      "alignment": {
+        "horizontal": null,
+        "vertical": null,
+        "wrap_text": false
+      },
+      "border": {
+        "left": null,
+        "right": {
+          "style": "thin"
+        },
+        "top": null,
+        "bottom": null
+      }
+    },
+    "A20": {
+      "value": null,
+      "number_format": "General",
+      "font": {
+        "name": "Calibri",
+        "size": 10.0,
+        "bold": false,
+        "italic": false
+      },
+      "alignment": {
+        "horizontal": null,
+        "vertical": null,
+        "wrap_text": false
+      },
+      "border": {
+        "left": {
+          "style": "thin"
+        },
+        "right": {
+          "style": "thin"
+        },
+        "top": null,
+        "bottom": {
+          "style": "thin"
+        }
+      }
+    },
+    "B20": {
+      "value": null,
+      "number_format": "General",
+      "font": {
+        "name": "Calibri",
+        "size": 10.0,
+        "bold": false,
+        "italic": false
+      },
+      "alignment": {
+        "horizontal": null,
+        "vertical": null,
+        "wrap_text": false
+      },
+      "border": {
+        "left": {
+          "style": "thin"
+        },
+        "right": null,
+        "top": null,
+        "bottom": {
+          "style": "thin"
+        }
+      }
+    },
+    "C20": {
+      "value": null,
+      "number_format": "General",
+      "font": {
+        "name": "Calibri",
+        "size": 10.0,
+        "bold": false,
+        "italic": false
+      },
+      "alignment": {
+        "horizontal": null,
+        "vertical": null,
+        "wrap_text": false
+      },
+      "border": {
+        "left": null,
+        "right": {
+          "style": "thin"
+        },
+        "top": null,
+        "bottom": {
+          "style": "thin"
+        }
+      }
+    },
+    "D20": {
+      "value": null,
+      "number_format": "General",
+      "font": {
+        "name": "Calibri",
+        "size": 10.0,
+        "bold": false,
+        "italic": false
+      },
+      "alignment": {
+        "horizontal": null,
+        "vertical": null,
+        "wrap_text": false
+      },
+      "border": {
+        "left": null,
+        "right": {
+          "style": "thin"
+        },
+        "top": null,
+        "bottom": null
+      }
+    },
+    "E20": {
+      "value": null,
+      "number_format": "General",
+      "font": {
+        "name": "Calibri",
+        "size": 10.0,
+        "bold": false,
+        "italic": false
+      },
+      "alignment": {
+        "horizontal": null,
+        "vertical": null,
+        "wrap_text": false
+      },
+      "border": {
+        "left": {
+          "style": "thin"
+        },
+        "right": {
+          "style": "thin"
+        },
+        "top": null,
+        "bottom": null
+      }
+    },
+    "F20": {
+      "value": null,
+      "number_format": "General",
+      "font": {
+        "name": "Calibri",
+        "size": 10.0,
+        "bold": false,
+        "italic": false
+      },
+      "alignment": {
+        "horizontal": null,
+        "vertical": null,
+        "wrap_text": false
+      },
+      "border": {
+        "left": {
+          "style": "thin"
+        },
+        "right": null,
+        "top": null,
+        "bottom": null
+      }
+    },
+    "G20": {
+      "value": null,
+      "number_format": "General",
+      "font": {
+        "name": "Calibri",
+        "size": 10.0,
+        "bold": false,
+        "italic": false
+      },
+      "alignment": {
+        "horizontal": null,
+        "vertical": null,
+        "wrap_text": false
+      },
+      "border": {
+        "left": null,
+        "right": {
+          "style": "thin"
+        },
+        "top": null,
+        "bottom": null
+      }
+    },
+    "A21": {
+      "value": " ",
+      "number_format": "General",
+      "font": {
+        "name": "Calibri",
+        "size": 10.0,
+        "bold": false,
+        "italic": false
+      },
+      "alignment": {
+        "horizontal": null,
+        "vertical": "center",
+        "wrap_text": false
+      },
+      "border": {
+        "left": {
+          "style": "thin"
+        },
+        "right": {
+          "style": "thin"
+        },
+        "top": {
+          "style": "thin"
+        },
+        "bottom": {
+          "style": "thin"
+        }
+      }
+    },
+    "B21": {
+      "value": null,
+      "number_format": "General",
+      "font": {
+        "name": "Calibri",
+        "size": 10.0,
+        "bold": false,
+        "italic": false
+      },
+      "alignment": {
+        "horizontal": "center",
+        "vertical": null,
+        "wrap_text": false
+      },
+      "border": {
+        "left": null,
+        "right": null,
+        "top": {
+          "style": "thin"
+        },
+        "bottom": {
+          "style": "thin"
+        }
+      }
+    },
+    "C21": {
+      "value": null,
+      "number_format": "General",
+      "font": {
+        "name": "Calibri",
+        "size": 10.0,
+        "bold": false,
+        "italic": false
+      },
+      "alignment": {
+        "horizontal": null,
+        "vertical": null,
+        "wrap_text": false
+      },
+      "border": {
+        "left": null,
+        "right": {
+          "style": "thin"
+        },
+        "top": {
+          "style": "thin"
+        },
+        "bottom": {
+          "style": "thin"
+        }
+      }
+    },
+    "D21": {
+      "value": "TOTAL AMOUNT",
+      "number_format": "General",
+      "font": {
+        "name": "Calibri",
+        "size": 10.0,
+        "bold": false,
+        "italic": false
+      },
+      "alignment": {
+        "horizontal": "center",
+        "vertical": "center",
+        "wrap_text": false
+      },
+      "border": {
+        "left": {
+          "style": "thin"
+        },
+        "right": null,
+        "top": {
+          "style": "thin"
+        },
+        "bottom": {
+          "style": "thin"
+        }
+      }
+    },
+    "E21": {
+      "value": null,
+      "number_format": "General",
+      "font": {
+        "name": "Calibri",
+        "size": 10.0,
+        "bold": false,
+        "italic": false
+      },
+      "alignment": {
+        "horizontal": null,
+        "vertical": null,
+        "wrap_text": false
+      },
+      "border": {
+        "left": null,
+        "right": {
+          "style": "thin"
+        },
+        "top": {
+          "style": "thin"
+        },
+        "bottom": {
+          "style": "thin"
+        }
+      }
+    },
+    "F21": {
+      "value": "=F13",
+      "number_format": "#,##0",
+      "font": {
+        "name": "Calibri",
+        "size": 10.0,
+        "bold": false,
+        "italic": false
+      },
+      "alignment": {
+        "horizontal": "center",
+        "vertical": "top",
+        "wrap_text": false
+      },
+      "border": {
+        "left": {
+          "style": "thin"
+        },
+        "right": null,
+        "top": {
+          "style": "thin"
+        },
+        "bottom": {
+          "style": "thin"
+        }
+      }
+    },
+    "G21": {
+      "value": null,
+      "number_format": "General",
+      "font": {
+        "name": "Calibri",
+        "size": 10.0,
+        "bold": false,
+        "italic": false
+      },
+      "alignment": {
+        "horizontal": null,
+        "vertical": null,
+        "wrap_text": false
+      },
+      "border": {
+        "left": null,
+        "right": {
+          "style": "thin"
+        },
+        "top": {
+          "style": "thin"
+        },
+        "bottom": {
+          "style": "thin"
+        }
+      }
+    },
+    "A22": {
+      "value": " ",
+      "number_format": "General",
+      "font": {
+        "name": "Calibri",
+        "size": 10.0,
+        "bold": false,
+        "italic": false
+      },
+      "alignment": {
+        "horizontal": null,
+        "vertical": "center",
+        "wrap_text": false
+      },
+      "border": {
+        "left": {
+          "style": "thin"
+        },
+        "right": null,
+        "top": null,
+        "bottom": null
+      }
+    },
+    "B22": {
+      "value": null,
+      "number_format": "General",
+      "font": {
+        "name": "Calibri",
+        "size": 10.0,
+        "bold": false,
+        "italic": false
+      },
+      "alignment": {
+        "horizontal": null,
+        "vertical": null,
+        "wrap_text": false
+      },
+      "border": {
+        "left": null,
+        "right": null,
+        "top": null,
+        "bottom": null
+      }
+    },
+    "C22": {
+      "value": null,
+      "number_format": "General",
+      "font": {
+        "name": "Calibri",
+        "size": 10.0,
+        "bold": false,
+        "italic": false
+      },
+      "alignment": {
+        "horizontal": "center",
+        "vertical": "center",
+        "wrap_text": false
+      },
+      "border": {
+        "left": null,
+        "right": null,
+        "top": null,
+        "bottom": null
+      }
+    },
+    "D22": {
+      "value": null,
+      "number_format": "General",
+      "font": {
+        "name": "Calibri",
+        "size": 10.0,
+        "bold": false,
+        "italic": false
+      },
+      "alignment": {
+        "horizontal": null,
+        "vertical": "center",
+        "wrap_text": false
+      },
+      "border": {
+        "left": null,
+        "right": null,
+        "top": null,
+        "bottom": null
+      }
+    },
+    "E22": {
+      "value": null,
+      "number_format": "General",
+      "font": {
+        "name": "Calibri",
+        "size": 10.0,
+        "bold": false,
+        "italic": false
+      },
+      "alignment": {
+        "horizontal": null,
+        "vertical": "center",
+        "wrap_text": false
+      },
+      "border": {
+        "left": null,
+        "right": null,
+        "top": null,
+        "bottom": null
+      }
+    },
+    "F22": {
+      "value": null,
+      "number_format": "General",
+      "font": {
+        "name": "Calibri",
+        "size": 10.0,
+        "bold": false,
+        "italic": false
+      },
+      "alignment": {
+        "horizontal": null,
+        "vertical": "center",
+        "wrap_text": false
+      },
+      "border": {
+        "left": null,
+        "right": null,
+        "top": null,
+        "bottom": null
+      }
+    },
+    "G22": {
+      "value": null,
+      "number_format": "General",
+      "font": {
+        "name": "Calibri",
+        "size": 10.0,
+        "bold": false,
+        "italic": false
+      },
+      "alignment": {
+        "horizontal": null,
+        "vertical": "center",
+        "wrap_text": false
+      },
+      "border": {
+        "left": null,
+        "right": {
+          "style": "thin"
+        },
+        "top": null,
+        "bottom": null
+      }
+    },
+    "A23": {
+      "value": " ",
+      "number_format": "General",
+      "font": {
+        "name": "Calibri",
+        "size": 10.0,
+        "bold": false,
+        "italic": false
+      },
+      "alignment": {
+        "horizontal": null,
+        "vertical": "center",
+        "wrap_text": false
+      },
+      "border": {
+        "left": {
+          "style": "thin"
+        },
+        "right": null,
+        "top": null,
+        "bottom": null
+      }
+    },
+    "B23": {
+      "value": null,
+      "number_format": "General",
+      "font": {
+        "name": "Calibri",
+        "size": 10.0,
+        "bold": false,
+        "italic": false
+      },
+      "alignment": {
+        "horizontal": null,
+        "vertical": null,
+        "wrap_text": false
+      },
+      "border": {
+        "left": null,
+        "right": null,
+        "top": null,
+        "bottom": null
+      }
+    },
+    "C23": {
+      "value": null,
+      "number_format": "General",
+      "font": {
+        "name": "Calibri",
+        "size": 10.0,
+        "bold": false,
+        "italic": false
+      },
+      "alignment": {
+        "horizontal": "center",
+        "vertical": "center",
+        "wrap_text": false
+      },
+      "border": {
+        "left": null,
+        "right": null,
+        "top": null,
+        "bottom": null
+      }
+    },
+    "D23": {
+      "value": null,
+      "number_format": "General",
+      "font": {
+        "name": "Calibri",
+        "size": 10.0,
+        "bold": false,
+        "italic": false
+      },
+      "alignment": {
+        "horizontal": null,
+        "vertical": "center",
+        "wrap_text": false
+      },
+      "border": {
+        "left": null,
+        "right": null,
+        "top": null,
+        "bottom": null
+      }
+    },
+    "E23": {
+      "value": null,
+      "number_format": "General",
+      "font": {
+        "name": "Calibri",
+        "size": 10.0,
+        "bold": false,
+        "italic": false
+      },
+      "alignment": {
+        "horizontal": null,
+        "vertical": "center",
+        "wrap_text": false
+      },
+      "border": {
+        "left": null,
+        "right": null,
+        "top": null,
+        "bottom": null
+      }
+    },
+    "F23": {
+      "value": null,
+      "number_format": "General",
+      "font": {
+        "name": "Calibri",
+        "size": 10.0,
+        "bold": false,
+        "italic": false
+      },
+      "alignment": {
+        "horizontal": null,
+        "vertical": "center",
+        "wrap_text": false
+      },
+      "border": {
+        "left": null,
+        "right": null,
+        "top": null,
+        "bottom": null
+      }
+    },
+    "G23": {
+      "value": null,
+      "number_format": "General",
+      "font": {
+        "name": "Calibri",
+        "size": 10.0,
+        "bold": false,
+        "italic": false
+      },
+      "alignment": {
+        "horizontal": null,
+        "vertical": "center",
+        "wrap_text": false
+      },
+      "border": {
+        "left": null,
+        "right": {
+          "style": "thin"
+        },
+        "top": null,
+        "bottom": null
+      }
+    },
+    "A24": {
+      "value": null,
+      "number_format": "General",
+      "font": {
+        "name": "Calibri",
+        "size": 10.0,
+        "bold": false,
+        "italic": false
+      },
+      "alignment": {
+        "horizontal": null,
+        "vertical": "center",
+        "wrap_text": false
+      },
+      "border": {
+        "left": {
+          "style": "thin"
+        },
+        "right": null,
+        "top": {
+          "style": "thin"
+        },
+        "bottom": {
+          "style": "thin"
+        }
+      }
+    },
+    "B24": {
+      "value": null,
+      "number_format": "General",
+      "font": {
+        "name": "Calibri",
+        "size": 10.0,
+        "bold": false,
+        "italic": false
+      },
+      "alignment": {
+        "horizontal": null,
+        "vertical": "center",
+        "wrap_text": false
+      },
+      "border": {
+        "left": null,
+        "right": null,
+        "top": {
+          "style": "thin"
+        },
+        "bottom": {
+          "style": "thin"
+        }
+      }
+    },
+    "C24": {
+      "value": null,
+      "number_format": "General",
+      "font": {
+        "name": "Calibri",
+        "size": 10.0,
+        "bold": false,
+        "italic": false
+      },
+      "alignment": {
+        "horizontal": null,
+        "vertical": "center",
+        "wrap_text": false
+      },
+      "border": {
+        "left": null,
+        "right": null,
+        "top": {
+          "style": "thin"
+        },
+        "bottom": {
+          "style": "thin"
+        }
+      }
+    },
+    "D24": {
+      "value": null,
+      "number_format": "General",
+      "font": {
+        "name": "Calibri",
+        "size": 10.0,
+        "bold": false,
+        "italic": false
+      },
+      "alignment": {
+        "horizontal": null,
+        "vertical": "center",
+        "wrap_text": false
+      },
+      "border": {
+        "left": null,
+        "right": null,
+        "top": {
+          "style": "thin"
+        },
+        "bottom": {
+          "style": "thin"
+        }
+      }
+    },
+    "E24": {
+      "value": "SIGN",
+      "number_format": "General",
+      "font": {
+        "name": "Calibri",
+        "size": 10.0,
+        "bold": false,
+        "italic": false
+      },
+      "alignment": {
+        "horizontal": "left",
+        "vertical": "center",
+        "wrap_text": false
+      },
+      "border": {
+        "left": null,
+        "right": {
+          "style": "thin"
+        },
+        "top": {
+          "style": "thin"
+        },
+        "bottom": {
+          "style": "thin"
+        }
+      }
+    },
+    "F24": {
+      "value": null,
+      "number_format": "General",
+      "font": {
+        "name": "Calibri",
+        "size": 10.0,
+        "bold": false,
+        "italic": false
+      },
+      "alignment": {
+        "horizontal": null,
+        "vertical": null,
+        "wrap_text": false
+      },
+      "border": {
+        "left": null,
+        "right": null,
+        "top": {
+          "style": "thin"
+        },
+        "bottom": {
+          "style": "thin"
+        }
+      }
+    },
+    "G24": {
+      "value": null,
+      "number_format": "General",
+      "font": {
+        "name": "Calibri",
+        "size": 10.0,
+        "bold": false,
+        "italic": false
+      },
+      "alignment": {
+        "horizontal": null,
+        "vertical": null,
+        "wrap_text": false
+      },
+      "border": {
+        "left": null,
+        "right": {
+          "style": "thin"
+        },
+        "top": {
+          "style": "thin"
+        },
+        "bottom": {
+          "style": "thin"
+        }
+      }
+    }
+  }
+}

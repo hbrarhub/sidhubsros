@@ -1,0 +1,51 @@
+{% extends "layout.html" %}
+{% block content %}
+<div class="card">
+  <div class="row">
+    <div>
+      <h2 style="margin:0">Invoice {{ inv.bill_no }}</h2>
+      <p class="muted">Date: {{ inv.invoice_date }} • Account No: {{ inv.account_no or "-" }}</p>
+      <p class="muted">Customer: {{ inv.customer_name }}</p>
+    </div>
+    <div style="display:flex;gap:10px;align-items:center">
+      <a class="btn primary" href="{{ url_for('invoice_pdf', invoice_id=inv.id) }}">Download PDF</a>
+      {% if current_user.role == "owner" %}
+      <form method="post" action="{{ url_for('invoice_delete', invoice_id=inv.id) }}" onsubmit="return confirm('Delete this invoice?');" style="display:inline">
+        <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+        <button class="btn danger" type="submit">Delete</button>
+      </form>
+      {% endif %}
+    </div>
+  </div>
+
+  <table class="tbl" style="margin-top:14px">
+    <thead>
+      <tr>
+        <th style="width:70px">S</th>
+        <th>Particulars</th>
+        <th style="width:140px">Qty (QTL)</th>
+        <th style="width:120px">Rate</th>
+        <th style="width:140px">Amount</th>
+      </tr>
+    </thead>
+    <tbody>
+      {% for it in items %}
+      <tr>
+        <td>{{ it.s_no }}</td>
+        <td>{{ it.particulars }}</td>
+        <td>{{ "%.3f"|format(it.qty_qtl or 0) }}</td>
+        <td>{{ "%.2f"|format(it.rate or 0) }}</td>
+        <td>{{ "%.2f"|format(it.amount or 0) }}</td>
+      </tr>
+      {% endfor %}
+      {% if items|length == 0 %}
+      <tr><td colspan="5" class="muted">No items saved for this invoice.</td></tr>
+      {% endif %}
+    </tbody>
+  </table>
+
+  <div class="row" style="margin-top:10px; justify-content:flex-end">
+    <div class="pillbox">Total: {{ "%.2f"|format(inv.total_amount or 0) }}</div>
+  </div>
+</div>
+{% endblock %}

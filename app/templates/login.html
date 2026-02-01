@@ -1,0 +1,21 @@
+{% extends "layout.html" %}
+{% block content %}
+<div class="card narrow">
+  <h2>Login</h2>
+  <form method="post" action="/login">
+    <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+
+    <label>Email</label>
+    <input class="in" name="email" autocomplete="username" required>
+
+    <label>Password</label>
+    <input class="in" name="password" type="password" autocomplete="current-password" required>
+
+    <button class="btn primary" type="submit">Login</button>
+  </form>
+
+  <div style="margin-top:12px">
+    <a class="muted" href="/forgot-password">Forgot password?</a>
+  </div>
+</div>
+{% endblock %}

@@ -1,0 +1,22 @@
+{% extends "layout.html" %}
+{% block content %}
+<div class="card narrow">
+  <h2>First-time Setup</h2>
+  <p class="muted">Create the Owner account (only once).</p>
+
+  <form method="post" action="/setup">
+    <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+
+    <label>Owner email</label>
+    <input class="in" name="email" autocomplete="email" required>
+
+    <label>Password</label>
+    <input class="in" type="password" name="password" autocomplete="new-password" required>
+
+    <label>Confirm password</label>
+    <input class="in" type="password" name="password2" autocomplete="new-password" required>
+
+    <button class="btn primary" type="submit">Create Owner</button>
+  </form>
+</div>
+{% endblock %}
